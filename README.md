@@ -10,10 +10,10 @@ Full Stack Development practical examination project. A web application that all
 
 | Service | URL |
 | --- | --- |
-| Frontend (Static Site) | `<FRONTEND_RENDER_URL>` |
-| Backend (Web Service) | `<BACKEND_RENDER_URL>` |
-| Backend Health Check | `<BACKEND_RENDER_URL>/api/health` |
-| Dashboard API | `<BACKEND_RENDER_URL>/api/dashboard` |
+| Frontend (Static Site) | https://fsd3-mt2-frontend-qag3.onrender.com |
+| Backend (Web Service) | https://fsd3-mt2-backend-woh6.onrender.com |
+| Backend Health Check | https://fsd3-mt2-backend-woh6.onrender.com/api/health |
+| Dashboard API | https://fsd3-mt2-backend-woh6.onrender.com/api/dashboard |
 
 > Render free instances may take 30-50 seconds to wake up after a period of inactivity.
 
